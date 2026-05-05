@@ -1,0 +1,7 @@
+model.pkl
+tfidf.pkl
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
